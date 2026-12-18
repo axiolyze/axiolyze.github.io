@@ -1,7 +1,6 @@
 title: Axiolyze notes
 description: Technical notes on actuarial and risk modelling by Xana Verte, Axiolyze.
-author:
-  name: Xana Verte
+author: Xana Verte
 url: "https://axiolyze.github.io"
 theme: minima
 permalink: /:title/
